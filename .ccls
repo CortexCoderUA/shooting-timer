@@ -1,0 +1,26 @@
+/home/cortexcoder/.platformio/packages/toolchain-atmelavr/bin/avr-gcc
+
+%c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto
+%cpp -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto
+
+-I/home/cortexcoder/Projects/shooting-timer/include
+-I/home/cortexcoder/Projects/shooting-timer/src
+-I/home/cortexcoder/Projects/shooting-timer/.pio/libdeps/nanoatmega328/GyverButton/src
+-I/home/cortexcoder/Projects/shooting-timer/.pio/libdeps/nanoatmega328/GyverOLED/src
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/libraries/Wire/src
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/libraries/SPI/src
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/cores/arduino
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/variants/eightanaloginputs
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/libraries/HID/src
+-I/home/cortexcoder/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src
+-I/home/cortexcoder/.platformio/packages/toolchain-atmelavr/lib/gcc/avr/7.3.0/include
+-I/home/cortexcoder/.platformio/packages/toolchain-atmelavr/lib/gcc/avr/7.3.0/include-fixed
+-I/home/cortexcoder/.platformio/packages/toolchain-atmelavr/avr/include
+
+-DPLATFORMIO=60119
+-DARDUINO_AVR_NANO
+-DF_CPU=16000000L
+-DARDUINO_ARCH_AVR
+-DARDUINO=10808
+-D__AVR_ATmega328P__
