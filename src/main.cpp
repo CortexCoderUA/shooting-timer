@@ -2,6 +2,11 @@
 #include <GyverOLED.h>
 #include <GyverButton.h>
 
+#include "config.h"
+#include "Buzzer.hpp"
+
+Buzzer buzz(Config::BUZZER_PIN);
+
 #define BTN_PIN1 4
 #define BUZZER 6
 #define SCALE 2
