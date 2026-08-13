@@ -4,7 +4,9 @@
 
 #include "config.h"
 #include "Buzzer.hpp"
+#include "DisplayHandler.hpp"
 
+DisplayHandler display;
 Buzzer buzz(Config::BUZZER_PIN);
 
 #define BTN_PIN1 4
